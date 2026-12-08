@@ -6,6 +6,12 @@
 
 *Watch the 75-second demo: citizen lookup, staff quota allocation, and invitation PDF export.*
 
+### Admin walkthrough
+
+[![PRE-COS administrator quota allocation walkthrough](doc/admin-demo.gif)](doc/admin-demo.mp4)
+
+*Follow an administrator from opening an enrollment cycle to saving school quotas and checking the results.*
+
 ## The problem
 
 Every year, the Ministry assigns a limited number of pre-military service spots (*cupos*) across the country. Distributing those quotas, from the national total down to each school, and notifying selected students used to involve a lot of manual work. PRE-COS gives staff one place to do the distribution and lets citizens check their own status online.
