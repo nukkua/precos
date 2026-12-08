@@ -2,6 +2,9 @@
 
 > Web platform built for **Bolivia's Ministry of Defense** to manage pre-military service registration: citizens check whether they've been invited using their ID number, and staff distribute enrollment quotas across divisions, recruitment centers and schools, and generate official invitation letters as PDFs.
 
+[![PRE-COS demo](doc/demo.gif)](doc/demo.mp4)
+
+*Watch the 75-second demo: citizen lookup, staff quota allocation, and invitation PDF export.*
 
 ## The problem
 
